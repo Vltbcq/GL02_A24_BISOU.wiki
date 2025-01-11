@@ -3,25 +3,34 @@ Bienvenue dans GL02_A24_BISOU, une application conçue pour simplifier la gestio
 
 # Installation
 
-## Pré-requis :
+## Pré-requis 
     Node.js installé sur votre machine.
 
-## Étapes :
+## Étapes 
 
-### Clonez le dépôt du projet :         
+### Clonez le dépôt du projet       
     git clone https://github.com/Vltbcq/GL02_A24_BISOU.git
     
-### Déplacez vous dans le dossier :
+### Déplacez vous dans le dossier 
     cd GL02_A24_BISOU
 
-### Installez les dépendances :
+### Installez les dépendances 
 
     npm install
 
-## Lancement de l'application : 
+## Lancement de l'application
 
 ### Executer l'application
     npm exec bisou
 
-### Utilisation de commande:
+### Utilisation de commande
     npm run launch <commande>
+
+## Test
+
+### Lancer tous les tests
+    npm test
+
+### Lancer certain test
+    npm run test:model
+    npm run test:controller
