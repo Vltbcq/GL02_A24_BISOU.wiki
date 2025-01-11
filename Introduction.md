@@ -17,3 +17,9 @@ Bienvenue dans GL02_A24_BISOU, une application conçue pour simplifier la gestio
 ### Installez les dépendances :
 
     npm install
+
+## Lancement de l'application : 
+
+### Executer l'application
+    npm exec bisou
+
