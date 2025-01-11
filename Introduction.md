@@ -7,6 +7,7 @@ Bienvenue dans GL02_A24_BISOU, une application conçue pour simplifier la gestio
     Node.js installé sur votre machine.
 
 ## Étapes :
+
     ### Clonez le dépôt du projet :
           
       git clone https://github.com/Vltbcq/GL02_A24_BISOU.git
