@@ -23,3 +23,5 @@ Bienvenue dans GL02_A24_BISOU, une application conçue pour simplifier la gestio
 ### Executer l'application
     npm exec bisou
 
+### Utilisation de commande:
+    npm run launch <commande>
