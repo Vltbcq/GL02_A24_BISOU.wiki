@@ -6,10 +6,10 @@ Bienvenue dans GL02_A24_BISOU, une application conçue pour simplifier la gestio
 ### Pré-requis :
     Node.js installé sur votre machine.
 
-###Étapes :
+### Étapes :
     Clonez le dépôt du projet :
           
-       `git clone https://github.com/Vltbcq/GL02_A24_BISOU.git`
+      ` `git clone https://github.com/Vltbcq/GL02_A24_BISOU.git``
        `cd GL02_A24_BISOU`
 
      Installez les dépendances :
