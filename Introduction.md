@@ -1,0 +1,1 @@
+Bienvenue dans GL02_A24_BISOU, une application conçue pour simplifier la gestion et l'exécution de tests et d'examens. Ce guide vous accompagne pour l'installation, le lancement et l'utilisation des principales fonctionnalités.
