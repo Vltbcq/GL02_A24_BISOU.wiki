@@ -4,7 +4,7 @@ Bienvenue dans GL02_A24_BISOU, une application conçue pour simplifier la gestio
 # Installation
 
 ## Pré-requis 
-    Node.js installé sur votre machine.
+Node.js installé sur votre machine.
 
 ## Étapes 
 
